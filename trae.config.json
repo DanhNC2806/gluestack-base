@@ -1,0 +1,50 @@
+{
+  "project": {
+    "name": "base-expo",
+    "stack": {
+      "frameworks": ["React Native", "Expo"],
+      "language": "TypeScript",
+      "uiLibrary": "Gluestack UI",
+      "forms": "React Hook Form",
+      "stateManagement": "Zustand"
+    },
+    "architecture": {
+      "modulesRoot": "src/modules/*",
+      "enforceTypeScript": true
+    }
+  },
+  "answers": {
+    "language": "vi",
+    "alwaysUseTypeScript": true,
+    "preferShortCleanCode": true,
+    "splitComponents": true,
+    "useGluestackUIForUI": true,
+    "respectArchitecture": true
+  },
+  "generation": {
+    "defaultFileExtension": "ts",
+    "defaultReactFileExtension": "tsx",
+    "preferFunctionalComponents": true,
+    "preferHooks": true,
+    "forms": {
+      "library": "React Hook Form",
+      "useResolver": true
+    },
+    "state": {
+      "library": "Zustand"
+    },
+    "ui": {
+      "library": "Gluestack UI",
+      "themeAware": true
+    },
+    "icons": {
+      "library": "Lucide",
+      "package": "lucide-react-native"
+    }
+  },
+  "testing": {
+    "enabled": true,
+    "platforms": ["ios", "android"],
+    "web": false
+  }
+}
